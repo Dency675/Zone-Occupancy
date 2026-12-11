@@ -1,0 +1,478 @@
+2026-12-11 02:15:46,822 | INFO | Logging system test started
+2026-12-11 02:15:46,823 | INFO | Sensor detection test
+2026-12-11 02:15:46,823 | WARNING | MQTT connection unavailable
+2026-12-11 02:15:46,823 | ERROR | Example database error
+2026-12-11 02:37:31,343 | INFO | Starting MQTT connection
+2026-12-11 02:37:31,350 | INFO | Connected to MQTT broker at localhost:1883
+2026-12-11 02:37:31,845 | INFO | Sensor data successfully delivered to MQTT broker
+2026-12-11 02:37:31,846 | INFO | Stopping MQTT client
+2026-12-11 02:37:31,846 | INFO | Disconnected from MQTT broker normally
+2026-12-11 02:37:48,673 | INFO | Starting MQTT connection
+2026-12-11 02:37:48,680 | INFO | Connected to MQTT broker at localhost:1883
+2026-12-11 02:37:49,176 | INFO | Sensor data successfully delivered to MQTT broker
+2026-12-11 02:37:49,176 | INFO | Stopping MQTT client
+2026-12-11 02:37:49,177 | INFO | Disconnected from MQTT broker normally
+2026-12-11 02:41:35,479 | INFO | Database initialised successfully
+2026-12-11 02:41:37,678 | INFO | Zone occupancy system started
+2026-12-11 02:41:37,679 | INFO | Starting MQTT connection
+2026-12-11 02:41:37,688 | INFO | Connected to MQTT broker at localhost:1883
+2026-12-11 02:41:38,181 | INFO | MQTT communication ready
+2026-12-11 02:41:38,289 | INFO | Sensor status changed: EMPTY | PIR: False | IR: False
+2026-12-11 02:41:38,396 | INFO | Sensor record 62 saved to local database: EMPTY
+2026-12-11 02:41:38,399 | INFO | Record 62 successfully delivered to MQTT broker
+2026-12-11 02:41:38,410 | INFO | Database record 62 marked as SENT
+2026-12-11 02:41:43,451 | INFO | Sensor record 63 saved to local database: EMPTY
+2026-12-11 02:41:43,455 | INFO | Record 63 successfully delivered to MQTT broker
+2026-12-11 02:41:43,468 | INFO | Database record 63 marked as SENT
+2026-12-11 02:41:48,514 | INFO | Sensor record 64 saved to local database: EMPTY
+2026-12-11 02:41:48,518 | INFO | Record 64 successfully delivered to MQTT broker
+2026-12-11 02:41:48,533 | INFO | Database record 64 marked as SENT
+2026-12-11 02:41:48,635 | INFO | Sensor status changed: PIR_ONLY | PIR: True | IR: False
+2026-12-11 02:41:48,885 | INFO | Sensor record 65 saved to local database: PIR_ONLY
+2026-12-11 02:41:48,889 | INFO | Record 65 successfully delivered to MQTT broker
+2026-12-11 02:41:48,903 | INFO | Database record 65 marked as SENT
+2026-12-11 02:41:52,623 | INFO | Sensor status changed: BOTH_CONFIRMING | PIR: True | IR: True
+2026-12-11 02:41:52,850 | INFO | Sensor record 66 saved to local database: BOTH_CONFIRMING
+2026-12-11 02:41:52,855 | INFO | Record 66 successfully delivered to MQTT broker
+2026-12-11 02:41:52,870 | INFO | Database record 66 marked as SENT
+2026-12-11 02:41:52,971 | INFO | Sensor status changed: PIR_ONLY | PIR: True | IR: False
+2026-12-11 02:41:53,201 | INFO | Sensor record 67 saved to local database: PIR_ONLY
+2026-12-11 02:41:53,205 | INFO | Record 67 successfully delivered to MQTT broker
+2026-12-11 02:41:53,218 | INFO | Database record 67 marked as SENT
+2026-12-11 02:41:54,424 | INFO | Sensor status changed: BOTH_CONFIRMING | PIR: True | IR: True
+2026-12-11 02:41:54,660 | INFO | Sensor record 68 saved to local database: BOTH_CONFIRMING
+2026-12-11 02:41:54,664 | INFO | Record 68 successfully delivered to MQTT broker
+2026-12-11 02:41:54,678 | INFO | Database record 68 marked as SENT
+2026-12-11 02:41:54,779 | INFO | Sensor status changed: IR_ONLY | PIR: False | IR: True
+2026-12-11 02:41:55,009 | INFO | Sensor record 69 saved to local database: IR_ONLY
+2026-12-11 02:41:55,013 | INFO | Record 69 successfully delivered to MQTT broker
+2026-12-11 02:41:55,029 | INFO | Database record 69 marked as SENT
+2026-12-11 02:41:57,844 | INFO | Sensor status changed: EMPTY | PIR: False | IR: False
+2026-12-11 02:41:58,083 | INFO | Sensor record 70 saved to local database: EMPTY
+2026-12-11 02:41:58,088 | INFO | Record 70 successfully delivered to MQTT broker
+2026-12-11 02:41:58,103 | INFO | Database record 70 marked as SENT
+2026-12-11 02:41:58,709 | INFO | Sensor status changed: IR_ONLY | PIR: False | IR: True
+2026-12-11 02:41:58,932 | INFO | Sensor record 71 saved to local database: IR_ONLY
+2026-12-11 02:41:58,938 | INFO | Record 71 successfully delivered to MQTT broker
+2026-12-11 02:41:58,951 | INFO | Database record 71 marked as SENT
+2026-12-11 02:41:59,153 | INFO | Sensor status changed: EMPTY | PIR: False | IR: False
+2026-12-11 02:41:59,379 | INFO | Sensor record 72 saved to local database: EMPTY
+2026-12-11 02:41:59,383 | INFO | Record 72 successfully delivered to MQTT broker
+2026-12-11 02:41:59,396 | INFO | Database record 72 marked as SENT
+2026-12-11 02:42:00,403 | INFO | Sensor status changed: IR_ONLY | PIR: False | IR: True
+2026-12-11 02:42:00,626 | INFO | Sensor record 73 saved to local database: IR_ONLY
+2026-12-11 02:42:00,630 | INFO | Record 73 successfully delivered to MQTT broker
+2026-12-11 02:42:00,643 | INFO | Database record 73 marked as SENT
+2026-12-11 02:42:00,845 | INFO | Sensor status changed: EMPTY | PIR: False | IR: False
+2026-12-11 02:42:01,082 | INFO | Sensor record 74 saved to local database: EMPTY
+2026-12-11 02:42:01,087 | INFO | Record 74 successfully delivered to MQTT broker
+2026-12-11 02:42:01,101 | INFO | Database record 74 marked as SENT
+2026-12-11 02:42:01,303 | INFO | Sensor status changed: IR_ONLY | PIR: False | IR: True
+2026-12-11 02:42:01,527 | INFO | Sensor record 75 saved to local database: IR_ONLY
+2026-12-11 02:42:01,531 | INFO | Record 75 successfully delivered to MQTT broker
+2026-12-11 02:42:01,545 | INFO | Database record 75 marked as SENT
+2026-12-11 02:42:01,646 | INFO | Sensor status changed: EMPTY | PIR: False | IR: False
+2026-12-11 02:42:01,858 | INFO | Sensor record 76 saved to local database: EMPTY
+2026-12-11 02:42:01,862 | INFO | Record 76 successfully delivered to MQTT broker
+2026-12-11 02:42:01,875 | INFO | Database record 76 marked as SENT
+2026-12-11 02:42:01,977 | INFO | Sensor status changed: BOTH_CONFIRMING | PIR: True | IR: True
+2026-12-11 02:42:02,204 | INFO | Sensor record 77 saved to local database: BOTH_CONFIRMING
+2026-12-11 02:42:02,208 | INFO | Record 77 successfully delivered to MQTT broker
+2026-12-11 02:42:02,221 | INFO | Database record 77 marked as SENT
+2026-12-11 02:42:04,937 | INFO | Sensor status changed: PIR_ONLY | PIR: True | IR: False
+2026-12-11 02:42:05,163 | INFO | Sensor record 78 saved to local database: PIR_ONLY
+2026-12-11 02:42:05,167 | INFO | Record 78 successfully delivered to MQTT broker
+2026-12-11 02:42:05,182 | INFO | Database record 78 marked as SENT
+2026-12-11 02:42:05,786 | INFO | Sensor status changed: BOTH_CONFIRMING | PIR: True | IR: True
+2026-12-11 02:42:06,016 | INFO | Sensor record 79 saved to local database: BOTH_CONFIRMING
+2026-12-11 02:42:06,021 | INFO | Record 79 successfully delivered to MQTT broker
+2026-12-11 02:42:06,036 | INFO | Database record 79 marked as SENT
+2026-12-11 02:42:06,238 | INFO | Sensor status changed: PIR_ONLY | PIR: True | IR: False
+2026-12-11 02:42:06,449 | INFO | Sensor record 80 saved to local database: PIR_ONLY
+2026-12-11 02:42:06,452 | INFO | Record 80 successfully delivered to MQTT broker
+2026-12-11 02:42:06,466 | INFO | Database record 80 marked as SENT
+2026-12-11 02:42:06,567 | INFO | Sensor status changed: BOTH_CONFIRMING | PIR: True | IR: True
+2026-12-11 02:42:06,782 | INFO | Sensor record 81 saved to local database: BOTH_CONFIRMING
+2026-12-11 02:42:06,786 | INFO | Record 81 successfully delivered to MQTT broker
+2026-12-11 02:42:06,801 | INFO | Database record 81 marked as SENT
+2026-12-11 02:42:09,619 | INFO | Sensor status changed: SUSTAINED_DETECTION | PIR: True | IR: True
+2026-12-11 02:42:09,853 | INFO | Sensor record 82 saved to local database: SUSTAINED_DETECTION
+2026-12-11 02:42:09,857 | INFO | Record 82 successfully delivered to MQTT broker
+2026-12-11 02:42:09,874 | INFO | Database record 82 marked as SENT
+2026-12-11 02:42:10,679 | INFO | Sensor status changed: PIR_ONLY | PIR: True | IR: False
+2026-12-11 02:42:10,894 | INFO | Sensor record 83 saved to local database: PIR_ONLY
+2026-12-11 02:42:10,899 | INFO | Record 83 successfully delivered to MQTT broker
+2026-12-11 02:42:10,915 | INFO | Database record 83 marked as SENT
+2026-12-11 02:42:13,129 | INFO | Sensor status changed: EMPTY | PIR: False | IR: False
+2026-12-11 02:42:13,362 | INFO | Sensor record 84 saved to local database: EMPTY
+2026-12-11 02:42:13,366 | INFO | Record 84 successfully delivered to MQTT broker
+2026-12-11 02:42:13,379 | INFO | Database record 84 marked as SENT
+2026-12-11 02:42:13,581 | INFO | Sensor status changed: PIR_ONLY | PIR: True | IR: False
+2026-12-11 02:42:13,801 | INFO | Sensor record 85 saved to local database: PIR_ONLY
+2026-12-11 02:42:13,805 | INFO | Record 85 successfully delivered to MQTT broker
+2026-12-11 02:42:13,820 | INFO | Database record 85 marked as SENT
+2026-12-11 02:42:15,052 | INFO | System stopped by user
+2026-12-11 02:42:15,052 | INFO | System shutdown started
+2026-12-11 02:42:15,053 | INFO | Stopping MQTT client
+2026-12-11 02:42:15,054 | INFO | Disconnected from MQTT broker normally
+2026-12-11 02:42:15,056 | INFO | RGB controller released successfully
+2026-12-11 02:42:15,058 | INFO | Buzzer controller released successfully
+2026-12-11 02:42:15,258 | INFO | OLED controller released successfully
+2026-12-11 02:42:15,261 | INFO | PIR sensor released successfully
+2026-12-11 02:42:15,262 | INFO | IR sensor released successfully
+2026-12-11 02:42:15,263 | INFO | Zone occupancy system stopped
+2026-12-11 02:50:57,562 | INFO | Database initialised successfully
+2026-12-11 02:50:59,425 | INFO | Zone occupancy system started
+2026-12-11 02:50:59,426 | INFO | Starting MQTT connection
+2026-12-11 02:51:04,429 | WARNING | MQTT unavailable at startup. Offline storage enabled
+2026-12-11 02:51:04,611 | INFO | Sensor status changed: EMPTY | PIR: False | IR: False
+2026-12-11 02:51:04,787 | INFO | Sensor record 86 saved to local database: EMPTY
+2026-12-11 02:51:04,789 | INFO | Record 86 stored locally and awaiting MQTT delivery
+2026-12-11 02:51:09,828 | INFO | Sensor record 87 saved to local database: EMPTY
+2026-12-11 02:51:09,829 | INFO | Record 87 stored locally and awaiting MQTT delivery
+2026-12-11 02:51:14,876 | INFO | Sensor record 88 saved to local database: EMPTY
+2026-12-11 02:51:14,877 | INFO | Record 88 stored locally and awaiting MQTT delivery
+2026-12-11 02:51:19,399 | INFO | Sensor status changed: PIR_ONLY | PIR: True | IR: False
+2026-12-11 02:51:19,579 | INFO | Sensor record 89 saved to local database: PIR_ONLY
+2026-12-11 02:51:19,581 | INFO | Record 89 stored locally and awaiting MQTT delivery
+2026-12-11 02:51:24,620 | INFO | Sensor record 90 saved to local database: PIR_ONLY
+2026-12-11 02:51:24,622 | INFO | Record 90 stored locally and awaiting MQTT delivery
+2026-12-11 02:51:29,247 | INFO | Sensor status changed: BOTH_CONFIRMING | PIR: True | IR: True
+2026-12-11 02:51:29,359 | INFO | Sensor record 91 saved to local database: BOTH_CONFIRMING
+2026-12-11 02:51:29,361 | INFO | Record 91 stored locally and awaiting MQTT delivery
+2026-12-11 02:51:29,464 | INFO | Sensor status changed: PIR_ONLY | PIR: True | IR: False
+2026-12-11 02:51:29,576 | INFO | Sensor record 92 saved to local database: PIR_ONLY
+2026-12-11 02:51:29,577 | INFO | Record 92 stored locally and awaiting MQTT delivery
+2026-12-11 02:51:31,789 | INFO | Sensor status changed: EMPTY | PIR: False | IR: False
+2026-12-11 02:51:31,901 | INFO | Sensor record 93 saved to local database: EMPTY
+2026-12-11 02:51:31,902 | INFO | Record 93 stored locally and awaiting MQTT delivery
+2026-12-11 02:51:33,917 | INFO | Sensor status changed: IR_ONLY | PIR: False | IR: True
+2026-12-11 02:51:34,097 | INFO | Sensor record 94 saved to local database: IR_ONLY
+2026-12-11 02:51:34,100 | INFO | Record 94 stored locally and awaiting MQTT delivery
+2026-12-11 02:51:34,604 | INFO | Sensor status changed: EMPTY | PIR: False | IR: False
+2026-12-11 02:51:34,783 | INFO | Sensor record 95 saved to local database: EMPTY
+2026-12-11 02:51:34,786 | INFO | Record 95 stored locally and awaiting MQTT delivery
+2026-12-11 02:51:38,206 | INFO | Sensor status changed: IR_ONLY | PIR: False | IR: True
+2026-12-11 02:51:38,334 | INFO | Sensor record 96 saved to local database: IR_ONLY
+2026-12-11 02:51:38,335 | INFO | Record 96 stored locally and awaiting MQTT delivery
+2026-12-11 02:51:38,838 | INFO | Sensor status changed: EMPTY | PIR: False | IR: False
+2026-12-11 02:51:38,949 | INFO | Sensor record 97 saved to local database: EMPTY
+2026-12-11 02:51:38,951 | INFO | Record 97 stored locally and awaiting MQTT delivery
+2026-12-11 02:51:40,957 | INFO | Sensor status changed: IR_ONLY | PIR: False | IR: True
+2026-12-11 02:51:41,069 | INFO | Sensor record 98 saved to local database: IR_ONLY
+2026-12-11 02:51:41,070 | INFO | Record 98 stored locally and awaiting MQTT delivery
+2026-12-11 02:51:41,974 | INFO | Sensor status changed: EMPTY | PIR: False | IR: False
+2026-12-11 02:51:42,098 | INFO | Sensor record 99 saved to local database: EMPTY
+2026-12-11 02:51:42,099 | INFO | Record 99 stored locally and awaiting MQTT delivery
+2026-12-11 02:51:42,703 | INFO | Sensor status changed: IR_ONLY | PIR: False | IR: True
+2026-12-11 02:51:42,886 | INFO | Sensor record 100 saved to local database: IR_ONLY
+2026-12-11 02:51:42,888 | INFO | Record 100 stored locally and awaiting MQTT delivery
+2026-12-11 02:51:43,091 | INFO | Sensor status changed: EMPTY | PIR: False | IR: False
+2026-12-11 02:51:43,259 | INFO | Sensor record 101 saved to local database: EMPTY
+2026-12-11 02:51:43,262 | INFO | Record 101 stored locally and awaiting MQTT delivery
+2026-12-11 02:51:43,363 | INFO | Sensor status changed: IR_ONLY | PIR: False | IR: True
+2026-12-11 02:51:43,542 | INFO | Sensor record 102 saved to local database: IR_ONLY
+2026-12-11 02:51:43,545 | INFO | Record 102 stored locally and awaiting MQTT delivery
+2026-12-11 02:51:43,948 | INFO | Sensor status changed: EMPTY | PIR: False | IR: False
+2026-12-11 02:51:44,114 | INFO | Sensor record 103 saved to local database: EMPTY
+2026-12-11 02:51:44,116 | INFO | Record 103 stored locally and awaiting MQTT delivery
+2026-12-11 02:51:44,217 | INFO | Sensor status changed: IR_ONLY | PIR: False | IR: True
+2026-12-11 02:51:44,390 | INFO | Sensor record 104 saved to local database: IR_ONLY
+2026-12-11 02:51:44,393 | INFO | Record 104 stored locally and awaiting MQTT delivery
+2026-12-11 02:51:44,696 | INFO | Sensor status changed: PIR_ONLY | PIR: True | IR: False
+2026-12-11 02:51:44,876 | INFO | Sensor record 105 saved to local database: PIR_ONLY
+2026-12-11 02:51:44,878 | INFO | Record 105 stored locally and awaiting MQTT delivery
+2026-12-11 02:51:45,181 | INFO | Sensor status changed: BOTH_CONFIRMING | PIR: True | IR: True
+2026-12-11 02:51:45,302 | INFO | Sensor record 106 saved to local database: BOTH_CONFIRMING
+2026-12-11 02:51:45,303 | INFO | Record 106 stored locally and awaiting MQTT delivery
+2026-12-11 02:51:47,412 | INFO | Sensor status changed: PIR_ONLY | PIR: True | IR: False
+2026-12-11 02:51:47,523 | INFO | Sensor record 107 saved to local database: PIR_ONLY
+2026-12-11 02:51:47,524 | INFO | Record 107 stored locally and awaiting MQTT delivery
+2026-12-11 02:51:47,625 | INFO | Sensor status changed: BOTH_CONFIRMING | PIR: True | IR: True
+2026-12-11 02:51:47,737 | INFO | Sensor record 108 saved to local database: BOTH_CONFIRMING
+2026-12-11 02:51:47,739 | INFO | Record 108 stored locally and awaiting MQTT delivery
+2026-12-11 02:51:50,048 | INFO | Sensor status changed: PIR_ONLY | PIR: True | IR: False
+2026-12-11 02:51:50,159 | INFO | Sensor record 109 saved to local database: PIR_ONLY
+2026-12-11 02:51:50,161 | INFO | Record 109 stored locally and awaiting MQTT delivery
+2026-12-11 02:51:50,263 | INFO | Sensor status changed: BOTH_CONFIRMING | PIR: True | IR: True
+2026-12-11 02:51:50,439 | INFO | Sensor record 110 saved to local database: BOTH_CONFIRMING
+2026-12-11 02:51:50,441 | INFO | Record 110 stored locally and awaiting MQTT delivery
+2026-12-11 02:51:53,360 | INFO | Sensor status changed: SUSTAINED_DETECTION | PIR: True | IR: True
+2026-12-11 02:51:53,472 | INFO | Sensor record 111 saved to local database: SUSTAINED_DETECTION
+2026-12-11 02:51:53,473 | INFO | Record 111 stored locally and awaiting MQTT delivery
+2026-12-11 02:51:54,478 | INFO | Sensor status changed: PIR_ONLY | PIR: True | IR: False
+2026-12-11 02:51:54,588 | INFO | Sensor record 112 saved to local database: PIR_ONLY
+2026-12-11 02:51:54,590 | INFO | Record 112 stored locally and awaiting MQTT delivery
+2026-12-11 02:51:57,623 | INFO | System stopped by user
+2026-12-11 02:51:57,623 | INFO | System shutdown started
+2026-12-11 02:51:57,624 | INFO | Stopping MQTT client
+2026-12-11 02:51:58,443 | INFO | RGB controller released successfully
+2026-12-11 02:51:58,444 | INFO | Buzzer controller released successfully
+2026-12-11 02:51:58,603 | INFO | OLED controller released successfully
+2026-12-11 02:51:58,605 | INFO | PIR sensor released successfully
+2026-12-11 02:51:58,606 | INFO | IR sensor released successfully
+2026-12-11 02:51:58,607 | INFO | Zone occupancy system stopped
+2026-12-11 02:54:21,019 | INFO | Database initialised successfully
+2026-12-11 02:54:22,269 | INFO | Zone occupancy system started
+2026-12-11 02:54:22,270 | INFO | Starting MQTT connection
+2026-12-11 02:54:22,282 | INFO | Connected to MQTT broker at localhost:1883
+2026-12-11 02:54:22,772 | INFO | MQTT communication ready
+2026-12-11 02:54:22,882 | INFO | Sensor status changed: EMPTY | PIR: False | IR: False
+2026-12-11 02:54:22,993 | INFO | Sensor record 113 saved to local database: EMPTY
+2026-12-11 02:54:22,997 | INFO | Record 113 successfully delivered to MQTT broker
+2026-12-11 02:54:23,010 | INFO | Database record 113 marked as SENT
+2026-12-11 02:54:23,013 | INFO | Retrying 27 pending MQTT records
+2026-12-11 02:54:23,015 | INFO | Record 86 successfully delivered to MQTT broker
+2026-12-11 02:54:23,029 | INFO | Pending record 86 successfully delivered and marked SENT
+2026-12-11 02:54:23,031 | INFO | Record 87 successfully delivered to MQTT broker
+2026-12-11 02:54:23,042 | INFO | Pending record 87 successfully delivered and marked SENT
+2026-12-11 02:54:23,045 | INFO | Record 88 successfully delivered to MQTT broker
+2026-12-11 02:54:23,057 | INFO | Pending record 88 successfully delivered and marked SENT
+2026-12-11 02:54:23,059 | INFO | Record 89 successfully delivered to MQTT broker
+2026-12-11 02:54:23,071 | INFO | Pending record 89 successfully delivered and marked SENT
+2026-12-11 02:54:23,072 | INFO | Record 90 successfully delivered to MQTT broker
+2026-12-11 02:54:23,085 | INFO | Pending record 90 successfully delivered and marked SENT
+2026-12-11 02:54:23,086 | INFO | Record 91 successfully delivered to MQTT broker
+2026-12-11 02:54:23,099 | INFO | Pending record 91 successfully delivered and marked SENT
+2026-12-11 02:54:23,100 | INFO | Record 92 successfully delivered to MQTT broker
+2026-12-11 02:54:23,114 | INFO | Pending record 92 successfully delivered and marked SENT
+2026-12-11 02:54:23,115 | INFO | Record 93 successfully delivered to MQTT broker
+2026-12-11 02:54:23,127 | INFO | Pending record 93 successfully delivered and marked SENT
+2026-12-11 02:54:23,130 | INFO | Record 94 successfully delivered to MQTT broker
+2026-12-11 02:54:23,146 | INFO | Pending record 94 successfully delivered and marked SENT
+2026-12-11 02:54:23,148 | INFO | Record 95 successfully delivered to MQTT broker
+2026-12-11 02:54:23,164 | INFO | Pending record 95 successfully delivered and marked SENT
+2026-12-11 02:54:23,165 | INFO | Record 96 successfully delivered to MQTT broker
+2026-12-11 02:54:23,176 | INFO | Pending record 96 successfully delivered and marked SENT
+2026-12-11 02:54:23,178 | INFO | Record 97 successfully delivered to MQTT broker
+2026-12-11 02:54:23,191 | INFO | Pending record 97 successfully delivered and marked SENT
+2026-12-11 02:54:23,193 | INFO | Record 98 successfully delivered to MQTT broker
+2026-12-11 02:54:23,206 | INFO | Pending record 98 successfully delivered and marked SENT
+2026-12-11 02:54:23,208 | INFO | Record 99 successfully delivered to MQTT broker
+2026-12-11 02:54:23,220 | INFO | Pending record 99 successfully delivered and marked SENT
+2026-12-11 02:54:23,222 | INFO | Record 100 successfully delivered to MQTT broker
+2026-12-11 02:54:23,235 | INFO | Pending record 100 successfully delivered and marked SENT
+2026-12-11 02:54:23,237 | INFO | Record 101 successfully delivered to MQTT broker
+2026-12-11 02:54:23,268 | INFO | Pending record 101 successfully delivered and marked SENT
+2026-12-11 02:54:23,270 | INFO | Record 102 successfully delivered to MQTT broker
+2026-12-11 02:54:23,283 | INFO | Pending record 102 successfully delivered and marked SENT
+2026-12-11 02:54:23,284 | INFO | Record 103 successfully delivered to MQTT broker
+2026-12-11 02:54:23,300 | INFO | Pending record 103 successfully delivered and marked SENT
+2026-12-11 02:54:23,301 | INFO | Record 104 successfully delivered to MQTT broker
+2026-12-11 02:54:23,314 | INFO | Pending record 104 successfully delivered and marked SENT
+2026-12-11 02:54:23,315 | INFO | Record 105 successfully delivered to MQTT broker
+2026-12-11 02:54:23,327 | INFO | Pending record 105 successfully delivered and marked SENT
+2026-12-11 02:54:23,330 | INFO | Record 106 successfully delivered to MQTT broker
+2026-12-11 02:54:23,346 | INFO | Pending record 106 successfully delivered and marked SENT
+2026-12-11 02:54:23,348 | INFO | Record 107 successfully delivered to MQTT broker
+2026-12-11 02:54:23,360 | INFO | Pending record 107 successfully delivered and marked SENT
+2026-12-11 02:54:23,363 | INFO | Record 108 successfully delivered to MQTT broker
+2026-12-11 02:54:23,375 | INFO | Pending record 108 successfully delivered and marked SENT
+2026-12-11 02:54:23,378 | INFO | Record 109 successfully delivered to MQTT broker
+2026-12-11 02:54:23,389 | INFO | Pending record 109 successfully delivered and marked SENT
+2026-12-11 02:54:23,390 | INFO | Record 110 successfully delivered to MQTT broker
+2026-12-11 02:54:23,403 | INFO | Pending record 110 successfully delivered and marked SENT
+2026-12-11 02:54:23,404 | INFO | Record 111 successfully delivered to MQTT broker
+2026-12-11 02:54:23,417 | INFO | Pending record 111 successfully delivered and marked SENT
+2026-12-11 02:54:23,418 | INFO | Record 112 successfully delivered to MQTT broker
+2026-12-11 02:54:23,432 | INFO | Pending record 112 successfully delivered and marked SENT
+2026-12-11 02:54:28,069 | INFO | Sensor record 114 saved to local database: EMPTY
+2026-12-11 02:54:28,072 | INFO | Record 114 successfully delivered to MQTT broker
+2026-12-11 02:54:28,084 | INFO | Database record 114 marked as SENT
+2026-12-11 02:54:33,127 | INFO | Sensor record 115 saved to local database: EMPTY
+2026-12-11 02:54:33,129 | INFO | Record 115 successfully delivered to MQTT broker
+2026-12-11 02:54:33,146 | INFO | Database record 115 marked as SENT
+2026-12-11 02:54:34,433 | INFO | System stopped by user
+2026-12-11 02:54:34,433 | INFO | System shutdown started
+2026-12-11 02:54:34,433 | INFO | Stopping MQTT client
+2026-12-11 02:54:34,434 | INFO | Disconnected from MQTT broker normally
+2026-12-11 02:54:34,435 | INFO | RGB controller released successfully
+2026-12-11 02:54:34,436 | INFO | Buzzer controller released successfully
+2026-12-11 02:54:34,531 | INFO | OLED controller released successfully
+2026-12-11 02:54:34,532 | INFO | PIR sensor released successfully
+2026-12-11 02:54:34,533 | INFO | IR sensor released successfully
+2026-12-11 02:54:34,533 | INFO | Zone occupancy system stopped
+2026-12-11 03:31:53,056 | INFO | Starting Environment 2 MQTT receiver
+2026-12-11 03:31:53,067 | INFO | Environment 2 connected to MQTT broker
+2026-12-11 03:31:53,068 | INFO | Subscribed to MQTT topic: zone/pi1/sensors
+2026-12-11 03:32:31,826 | INFO | Database initialised successfully
+2026-12-11 03:32:34,042 | INFO | Zone occupancy system started
+2026-12-11 03:32:34,042 | INFO | Starting MQTT connection
+2026-12-11 03:32:34,050 | INFO | Connected to MQTT broker at localhost:1883
+2026-12-11 03:32:34,544 | INFO | MQTT communication ready
+2026-12-11 03:32:34,655 | INFO | Sensor status changed: EMPTY | PIR: False | IR: False
+2026-12-11 03:32:34,769 | INFO | Sensor record 116 saved to local database: EMPTY
+2026-12-11 03:32:34,773 | INFO | Sensor message received from topic zone/pi1/sensors
+2026-12-11 03:32:34,773 | INFO | Record 116 successfully delivered to MQTT broker
+2026-12-11 03:32:34,786 | INFO | Database record 116 marked as SENT
+2026-12-11 03:32:39,514 | INFO | Sensor status changed: PIR_ONLY | PIR: True | IR: False
+2026-12-11 03:32:39,626 | INFO | Sensor record 117 saved to local database: PIR_ONLY
+2026-12-11 03:32:39,629 | INFO | Sensor message received from topic zone/pi1/sensors
+2026-12-11 03:32:39,629 | INFO | Record 117 successfully delivered to MQTT broker
+2026-12-11 03:32:39,647 | INFO | Database record 117 marked as SENT
+2026-12-11 03:32:44,262 | INFO | Sensor status changed: BOTH_CONFIRMING | PIR: True | IR: True
+2026-12-11 03:32:44,430 | INFO | Sensor record 118 saved to local database: BOTH_CONFIRMING
+2026-12-11 03:32:44,433 | INFO | Record 118 successfully delivered to MQTT broker
+2026-12-11 03:32:44,433 | INFO | Sensor message received from topic zone/pi1/sensors
+2026-12-11 03:32:44,450 | INFO | Database record 118 marked as SENT
+2026-12-11 03:32:44,551 | INFO | Sensor status changed: PIR_ONLY | PIR: True | IR: False
+2026-12-11 03:32:44,663 | INFO | Sensor record 119 saved to local database: PIR_ONLY
+2026-12-11 03:32:44,666 | INFO | Sensor message received from topic zone/pi1/sensors
+2026-12-11 03:32:44,666 | INFO | Record 119 successfully delivered to MQTT broker
+2026-12-11 03:32:44,682 | INFO | Database record 119 marked as SENT
+2026-12-11 03:32:45,588 | INFO | Sensor status changed: EMPTY | PIR: False | IR: False
+2026-12-11 03:32:45,702 | INFO | Sensor record 120 saved to local database: EMPTY
+2026-12-11 03:32:45,708 | INFO | Record 120 successfully delivered to MQTT broker
+2026-12-11 03:32:45,708 | INFO | Sensor message received from topic zone/pi1/sensors
+2026-12-11 03:32:45,726 | INFO | Database record 120 marked as SENT
+2026-12-11 03:32:47,936 | INFO | Sensor status changed: IR_ONLY | PIR: False | IR: True
+2026-12-11 03:32:48,048 | INFO | Sensor record 121 saved to local database: IR_ONLY
+2026-12-11 03:32:48,052 | INFO | Sensor message received from topic zone/pi1/sensors
+2026-12-11 03:32:48,052 | INFO | Record 121 successfully delivered to MQTT broker
+2026-12-11 03:32:48,067 | INFO | Database record 121 marked as SENT
+2026-12-11 03:32:48,268 | INFO | Sensor status changed: EMPTY | PIR: False | IR: False
+2026-12-11 03:32:48,378 | INFO | Sensor record 122 saved to local database: EMPTY
+2026-12-11 03:32:48,382 | INFO | Record 122 successfully delivered to MQTT broker
+2026-12-11 03:32:48,383 | INFO | Sensor message received from topic zone/pi1/sensors
+2026-12-11 03:32:48,395 | INFO | Database record 122 marked as SENT
+2026-12-11 03:32:52,717 | INFO | Sensor status changed: PIR_ONLY | PIR: True | IR: False
+2026-12-11 03:32:52,832 | INFO | Sensor record 123 saved to local database: PIR_ONLY
+2026-12-11 03:32:52,835 | INFO | Sensor message received from topic zone/pi1/sensors
+2026-12-11 03:32:52,835 | INFO | Record 123 successfully delivered to MQTT broker
+2026-12-11 03:32:52,851 | INFO | Database record 123 marked as SENT
+2026-12-11 03:32:53,755 | INFO | System stopped by user
+2026-12-11 03:32:53,755 | INFO | System shutdown started
+2026-12-11 03:32:53,755 | INFO | Stopping MQTT client
+2026-12-11 03:32:53,756 | INFO | Disconnected from MQTT broker normally
+2026-12-11 03:32:53,757 | INFO | RGB controller released successfully
+2026-12-11 03:32:53,758 | INFO | Buzzer controller released successfully
+2026-12-11 03:32:53,853 | INFO | OLED controller released successfully
+2026-12-11 03:32:53,854 | INFO | PIR sensor released successfully
+2026-12-11 03:32:53,855 | INFO | IR sensor released successfully
+2026-12-11 03:32:53,855 | INFO | Zone occupancy system stopped
+2026-12-11 03:33:15,751 | INFO | Environment 2 disconnected normally
+2026-12-11 03:43:56,245 | INFO | Starting Environment 2 MQTT receiver
+2026-12-11 03:43:56,251 | INFO | Environment 2 connected to MQTT broker
+2026-12-11 03:43:56,251 | INFO | Subscribed to MQTT topic: zone/pi1/sensors
+2026-12-11 03:44:03,998 | INFO | Database initialised successfully
+2026-12-11 03:44:05,438 | INFO | Zone occupancy system started
+2026-12-11 03:44:05,439 | INFO | Starting MQTT connection
+2026-12-11 03:44:05,447 | INFO | Connected to MQTT broker at localhost:1883
+2026-12-11 03:44:05,941 | INFO | MQTT communication ready
+2026-12-11 03:44:06,049 | INFO | Sensor status changed: EMPTY | PIR: False | IR: False
+2026-12-11 03:44:06,159 | INFO | Sensor record 124 saved to local database: EMPTY
+2026-12-11 03:44:06,161 | INFO | Record 124 successfully delivered to MQTT broker
+2026-12-11 03:44:06,161 | INFO | Valid sensor message received: record 124
+2026-12-11 03:44:06,175 | INFO | Database record 124 marked as SENT
+2026-12-11 03:44:11,215 | INFO | Sensor record 125 saved to local database: EMPTY
+2026-12-11 03:44:11,220 | INFO | Valid sensor message received: record 125
+2026-12-11 03:44:11,220 | INFO | Record 125 successfully delivered to MQTT broker
+2026-12-11 03:44:11,236 | INFO | Database record 125 marked as SENT
+2026-12-11 03:44:12,042 | INFO | Sensor status changed: PIR_ONLY | PIR: True | IR: False
+2026-12-11 03:44:12,277 | INFO | Sensor record 126 saved to local database: PIR_ONLY
+2026-12-11 03:44:12,282 | INFO | Valid sensor message received: record 126
+2026-12-11 03:44:12,282 | INFO | Record 126 successfully delivered to MQTT broker
+2026-12-11 03:44:12,299 | INFO | Database record 126 marked as SENT
+2026-12-11 03:44:17,346 | INFO | Sensor record 127 saved to local database: PIR_ONLY
+2026-12-11 03:44:17,351 | INFO | Valid sensor message received: record 127
+2026-12-11 03:44:17,351 | INFO | Record 127 successfully delivered to MQTT broker
+2026-12-11 03:44:17,365 | INFO | Database record 127 marked as SENT
+2026-12-11 03:44:18,171 | INFO | Sensor status changed: EMPTY | PIR: False | IR: False
+2026-12-11 03:44:18,394 | INFO | Sensor record 128 saved to local database: EMPTY
+2026-12-11 03:44:18,399 | INFO | Valid sensor message received: record 128
+2026-12-11 03:44:18,398 | INFO | Record 128 successfully delivered to MQTT broker
+2026-12-11 03:44:18,424 | INFO | Database record 128 marked as SENT
+2026-12-11 03:44:19,430 | INFO | Sensor status changed: IR_ONLY | PIR: False | IR: True
+2026-12-11 03:44:19,666 | INFO | Sensor record 129 saved to local database: IR_ONLY
+2026-12-11 03:44:19,671 | INFO | Valid sensor message received: record 129
+2026-12-11 03:44:19,670 | INFO | Record 129 successfully delivered to MQTT broker
+2026-12-11 03:44:19,689 | INFO | Database record 129 marked as SENT
+2026-12-11 03:44:21,499 | INFO | Sensor status changed: EMPTY | PIR: False | IR: False
+2026-12-11 03:44:21,732 | INFO | Sensor record 130 saved to local database: EMPTY
+2026-12-11 03:44:21,736 | INFO | Valid sensor message received: record 130
+2026-12-11 03:44:21,736 | INFO | Record 130 successfully delivered to MQTT broker
+2026-12-11 03:44:21,756 | INFO | Database record 130 marked as SENT
+2026-12-11 03:44:26,079 | INFO | Sensor status changed: PIR_ONLY | PIR: True | IR: False
+2026-12-11 03:44:26,312 | INFO | Sensor record 131 saved to local database: PIR_ONLY
+2026-12-11 03:44:26,317 | INFO | Valid sensor message received: record 131
+2026-12-11 03:44:26,317 | INFO | Record 131 successfully delivered to MQTT broker
+2026-12-11 03:44:26,331 | INFO | Database record 131 marked as SENT
+2026-12-11 03:44:26,636 | INFO | Sensor status changed: BOTH_CONFIRMING | PIR: True | IR: True
+2026-12-11 03:44:26,857 | INFO | Sensor record 132 saved to local database: BOTH_CONFIRMING
+2026-12-11 03:44:26,861 | INFO | Record 132 successfully delivered to MQTT broker
+2026-12-11 03:44:26,862 | INFO | Valid sensor message received: record 132
+2026-12-11 03:44:26,879 | INFO | Database record 132 marked as SENT
+2026-12-11 03:44:27,081 | INFO | Sensor status changed: PIR_ONLY | PIR: True | IR: False
+2026-12-11 03:44:27,284 | INFO | Sensor record 133 saved to local database: PIR_ONLY
+2026-12-11 03:44:27,287 | INFO | Record 133 successfully delivered to MQTT broker
+2026-12-11 03:44:27,288 | INFO | Valid sensor message received: record 133
+2026-12-11 03:44:27,307 | INFO | Database record 133 marked as SENT
+2026-12-11 03:44:27,509 | INFO | Sensor status changed: BOTH_CONFIRMING | PIR: True | IR: True
+2026-12-11 03:44:27,742 | INFO | Sensor record 134 saved to local database: BOTH_CONFIRMING
+2026-12-11 03:44:27,746 | INFO | Valid sensor message received: record 134
+2026-12-11 03:44:27,746 | INFO | Record 134 successfully delivered to MQTT broker
+2026-12-11 03:44:27,762 | INFO | Database record 134 marked as SENT
+2026-12-11 03:44:30,579 | INFO | Sensor status changed: SUSTAINED_DETECTION | PIR: True | IR: True
+2026-12-11 03:44:30,822 | INFO | Sensor record 135 saved to local database: SUSTAINED_DETECTION
+2026-12-11 03:44:30,827 | INFO | Record 135 successfully delivered to MQTT broker
+2026-12-11 03:44:30,827 | INFO | Valid sensor message received: record 135
+2026-12-11 03:44:30,842 | INFO | Database record 135 marked as SENT
+2026-12-11 03:44:32,149 | INFO | Sensor status changed: IR_ONLY | PIR: False | IR: True
+2026-12-11 03:44:32,370 | INFO | Sensor record 136 saved to local database: IR_ONLY
+2026-12-11 03:44:32,374 | INFO | Valid sensor message received: record 136
+2026-12-11 03:44:32,374 | INFO | Record 136 successfully delivered to MQTT broker
+2026-12-11 03:44:32,390 | INFO | Database record 136 marked as SENT
+2026-12-11 03:44:32,592 | INFO | Sensor status changed: EMPTY | PIR: False | IR: False
+2026-12-11 03:44:32,828 | INFO | Sensor record 137 saved to local database: EMPTY
+2026-12-11 03:44:32,831 | INFO | Valid sensor message received: record 137
+2026-12-11 03:44:32,831 | INFO | Record 137 successfully delivered to MQTT broker
+2026-12-11 03:44:32,856 | INFO | Database record 137 marked as SENT
+2026-12-11 03:44:32,957 | INFO | Sensor status changed: PIR_ONLY | PIR: True | IR: False
+2026-12-11 03:44:33,189 | INFO | Sensor record 138 saved to local database: PIR_ONLY
+2026-12-11 03:44:33,194 | INFO | Valid sensor message received: record 138
+2026-12-11 03:44:33,194 | INFO | Record 138 successfully delivered to MQTT broker
+2026-12-11 03:44:33,213 | INFO | Database record 138 marked as SENT
+2026-12-11 03:44:36,667 | INFO | System stopped by user
+2026-12-11 03:44:36,668 | INFO | System shutdown started
+2026-12-11 03:44:36,668 | INFO | Stopping MQTT client
+2026-12-11 03:44:36,669 | INFO | Disconnected from MQTT broker normally
+2026-12-11 03:44:36,672 | INFO | RGB controller released successfully
+2026-12-11 03:44:36,673 | INFO | Buzzer controller released successfully
+2026-12-11 03:44:36,863 | INFO | OLED controller released successfully
+2026-12-11 03:44:36,864 | INFO | PIR sensor released successfully
+2026-12-11 03:44:36,866 | INFO | IR sensor released successfully
+2026-12-11 03:44:36,866 | INFO | Zone occupancy system stopped
+2026-12-11 03:45:04,479 | INFO | Environment 2 disconnected normally
+2026-12-11 03:57:10,023 | INFO | Starting Environment 2 MQTT receiver
+2026-12-11 03:57:10,028 | INFO | Environment 2 connected to MQTT broker
+2026-12-11 03:57:10,029 | INFO | Subscribed to MQTT topic: zone/pi1/sensors
+2026-12-11 03:57:15,521 | INFO | Database initialised successfully
+2026-12-11 03:57:17,424 | INFO | Zone occupancy system started
+2026-12-11 03:57:17,424 | INFO | Starting MQTT connection
+2026-12-11 03:57:17,432 | INFO | Connected to MQTT broker at localhost:1883
+2026-12-11 03:57:17,926 | INFO | MQTT communication ready
+2026-12-11 03:57:18,034 | INFO | Sensor status changed: EMPTY | PIR: False | IR: False
+2026-12-11 03:57:18,144 | INFO | Sensor record 139 saved to local database: EMPTY
+2026-12-11 03:57:18,147 | INFO | Record 139 successfully delivered to MQTT broker
+2026-12-11 03:57:18,147 | INFO | Record 139 validated and preprocessed successfully
+2026-12-11 03:57:18,159 | INFO | Database record 139 marked as SENT
+2026-12-11 03:57:23,205 | INFO | Sensor record 140 saved to local database: EMPTY
+2026-12-11 03:57:23,210 | INFO | Record 140 successfully delivered to MQTT broker
+2026-12-11 03:57:23,210 | INFO | Record 140 validated and preprocessed successfully
+2026-12-11 03:57:23,223 | INFO | Database record 140 marked as SENT
+2026-12-11 03:57:24,633 | INFO | Sensor status changed: IR_ONLY | PIR: False | IR: True
+2026-12-11 03:57:24,854 | INFO | Sensor record 141 saved to local database: IR_ONLY
+2026-12-11 03:57:24,858 | INFO | Record 141 successfully delivered to MQTT broker
+2026-12-11 03:57:24,859 | INFO | Record 141 validated and preprocessed successfully
+2026-12-11 03:57:24,874 | INFO | Database record 141 marked as SENT
+2026-12-11 03:57:26,881 | INFO | System stopped by user
+2026-12-11 03:57:26,882 | INFO | System shutdown started
+2026-12-11 03:57:26,882 | INFO | Stopping MQTT client
+2026-12-11 03:57:26,884 | INFO | Disconnected from MQTT broker normally
+2026-12-11 03:57:26,886 | INFO | RGB controller released successfully
+2026-12-11 03:57:26,887 | INFO | Buzzer controller released successfully
+2026-12-11 03:57:27,088 | INFO | OLED controller released successfully
+2026-12-11 03:57:27,090 | INFO | PIR sensor released successfully
+2026-12-11 03:57:27,091 | INFO | IR sensor released successfully
+2026-12-11 03:57:27,092 | INFO | Zone occupancy system stopped
+2026-12-11 03:57:29,882 | INFO | Environment 2 disconnected normally
